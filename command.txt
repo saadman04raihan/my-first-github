@@ -2,7 +2,9 @@
 git init
 
 #2. every time to add
-git add README.md
+git add .
+
+# every time you commit
 git commit -m "first commit"
 git branch -M main
 git remote add origin https://github.com/saadman04raihan/my-first-github.git
